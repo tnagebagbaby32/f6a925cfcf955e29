@@ -1,0 +1,8 @@
+Video URL:
+https://tnagebagbaby32.github.io/player/?list=https://raw.githubusercontent.com/tnagebagbaby32/f6a925cfcf955e29/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tnagebagbaby32.github.io/player/?list=https://raw.githubusercontent.com/tnagebagbaby32/f6a925cfcf955e29/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English): https://user-images.lasyhost.tech/subtitles/4a079b11e07d187f8a863ce3fdac6de2.ass
